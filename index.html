@@ -6,7 +6,7 @@
 * { box-sizing:border-box; }
 html,body { margin:0; padding:0; }
 body { min-height:100svh; display:flex; flex-direction:column; color:var(--ink); background:var(--paper); font-family:"Hiragino Mincho ProN"; }
-html[lang="en"] body { font-family:"adobe-caslon-pro",Georgia,serif; }
+html[lang="en"] body { font-family:"adobe-caslon-pro"; }
 a { color:inherit; }
 button { font:inherit; }
 .language-switch { position:absolute; top:20px; right:clamp(18px,4vw,52px); font-size:13px; text-decoration:none; letter-spacing:.04em; color:#596574; }
@@ -26,7 +26,7 @@ html[lang="en"] .cover .byline { font-size:18px; letter-spacing:.04em; }
 .read-link:hover,.read-link:focus-visible { color:#506a84; transform:translateY(3px); text-decoration:none; }
 .video-links { display:flex; justify-content:center; align-items:stretch; gap:clamp(8px,2.8vw,30px); margin:41px auto 0; padding:0; }
 .video-button { display:inline-flex; align-items:center; justify-content:center; gap:10px; appearance:none; cursor:pointer; background:transparent; color:#3e4b5b; border:0; padding:12px 6px; font-size:15px; text-decoration:none; line-height:1.5; }
-.video-button .play { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border:1px solid currentColor; border-radius:50%; font-family:Arial,sans-serif; font-size:11px; padding-left:2px; flex-shrink:0; }
+.video-button .play { display:inline-flex; align-items:center; justify-content:center; width:24px; height:24px; border:1px solid currentColor; border-radius:50%; font-family:inherit; font-size:11px; padding-left:2px; flex-shrink:0; }
 .video-button .video-name { text-align:left; }
 .video-button:hover .video-name,.video-button:focus-visible .video-name { text-decoration:underline; text-underline-offset:5px; }
 /* The existing footer style and content are carried over unchanged. */
